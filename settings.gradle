@@ -1,0 +1,4 @@
+package ru.wqkcpf.minecraftai.ai;
+
+public record AiChatMessage(String role, String content) {
+}
